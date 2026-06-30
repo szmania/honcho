@@ -23,7 +23,7 @@ if not os.getenv("PYTHON_DOTENV_DISABLED"):
 logger = logging.getLogger(__name__)
 
 ModelTransport = Literal["anthropic", "openai", "gemini", "litellm"]
-EmbeddingTransport = Literal["openai", "gemini"]
+EmbeddingTransport = Literal["openai", "gemini", "litellm"]
 
 
 def _default_embedding_model_for_transport(transport: EmbeddingTransport) -> str:
